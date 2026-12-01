@@ -6,7 +6,7 @@ const Header = ({cartCount}) => {
         <header className='header'>
             <h1 className='logo'>
                 <Link to="/">
-                    ☕오늘의 카페
+                    Today’s Bakery
                 </Link>
             </h1>
             <nav className='nav'>
