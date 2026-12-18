@@ -47,7 +47,7 @@ button { font-family: inherit; cursor: pointer; }
   gap: 8px;
   margin-top: 6px;
 
-  button { width: 28px; height: 28px; font-size: 15px; padding-bottom: 3px;}
+  button { width: 28px; height: 28px; font-size: 15px;  padding-bottom: 3px;}
   span { min-width: 18px; font-size: 15px; }
 }
 .remove-btn {
