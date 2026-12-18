@@ -1,8 +1,10 @@
+import type { Menu,Tab } from "../types"
+
 // 카테고리 탭에 보여 줄 이름 ("전체"는 모든 메뉴)
-export const categories = ["전체", "빵", "케이크·파이", "구움과자·디저트", "브런치"];
+export const categories:Tab[] = ["전체", "빵", "케이크·파이", "구움과자·디저트", "브런치"];
 
 // category는 위 categories 중 하나예요
-export const menus = [
+export const menus:Menu[] = [
     { id: 1, name: "우유식빵", category: "빵", price: 5500, emoji: "🍞", color: "#fff6d3", desc: "물 대신 우유로 반죽해 촉촉한 식빵" },
 
     { id: 2, name: "딸기 조각케이크", category: "케이크·파이", price: 6500, emoji: "🍰", color: "#f3f0ff", desc: "부드러운 생크림 시트에 신선한 딸기를 얹은 케이크" },
