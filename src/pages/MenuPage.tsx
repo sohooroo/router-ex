@@ -23,9 +23,9 @@ const MenuPage = () => {
 
     return (
         <div>
-            <h2 className="page-title">메뉴를 골라주세요</h2>
+            <h2 className="page-title">메뉴를 선택해주세요</h2>
             <p className="desc">
-                카드를 누르면 상세 화면으로 이동해요
+                메뉴 카드를 누르면 상세 화면으로 이동합니다
             </p>
             <div className="tabs">
                 {categories.map((c)=>(

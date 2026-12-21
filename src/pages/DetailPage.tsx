@@ -13,7 +13,7 @@ const DetailPage = () => {
     if(!menu){
         return(
             <div className='empty'>
-                <p>없는 메뉴예요😢</p>
+                <p>없는 메뉴입니다😢</p>
                 <Link to='/' className='btn'>홈으로 가기</Link>
             </div>
         )
